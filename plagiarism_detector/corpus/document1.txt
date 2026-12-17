@@ -1,0 +1,13 @@
+
+L'intelligence artificielle est une branche de l'informatique
+qui permet aux machines de simuler certaines capacités
+humaines comme l'apprentissage, le raisonnement et la résolution
+de problèmes.
+
+Le machine learning est une technique d'intelligence artificielle
+qui permet aux systèmes informatiques d'apprendre à partir
+des données sans être explicitement programmés pour chaque tâche.
+
+Les réseaux de neurones artificiels sont inspirés du fonctionnement
+du cerveau humain. Ils sont utilisés dans la reconnaissance
+d'images, le traitement du langage naturel et la prédiction.

@@ -1,0 +1,10 @@
+
+L'Internet des objets désigne un ensemble d'objets physiques
+connectés à Internet capables de collecter et d'échanger
+des informations.
+
+Les capteurs permettent de mesurer différentes informations
+comme la température, l'humidité et la pression.
+
+Le Big Data représente le traitement de grandes quantités
+de données provenant de différentes sources.
